@@ -60,6 +60,9 @@ Effects: AccordionSlider · ImageTrail · StickyStack · FlipCards · and more
 
 ## 📌 Pinned Repositories
 
+- [How would you debug a slow API in production?](https://github.com/1983shiv/Tracing-a-Slow-API-on-AWS-CDK-TypeScript-)
+  _A hands-on aws lab that answers a common question: "How would you debug a slow API in production?"_
+  
 - [Kafka vs Traditional Database](https://github.com/1983shiv/Kafka-vs-Traditional-Database)  
   _Explore the architectural differences, performance, and use-cases between Apache Kafka and traditional databases._
 
